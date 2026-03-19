@@ -1,0 +1,161 @@
+:root {
+	--primary-color: #6366f1; /* Indigo 500 */
+	--primary-hover: #4f46e5; /* Indigo 600 */
+	--secondary-color: #ec4899; /* Pink 500 */
+	--bg-color: #f8fafc; /* Slate 50 */
+	--text-color: #1e293b; /* Slate 800 */
+	--card-bg: #ffffff;
+	--nav-bg: #ffffff;
+	--border-color: #e2e8f0; /* Slate 200 */
+	--shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+	--shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+	--shadow-lg:
+		0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+	--radius: 16px;
+}
+
+body {
+	font-family:
+		"Segoe UI",
+		system-ui,
+		-apple-system,
+		sans-serif;
+	background-color: var(--bg-color);
+	color: var(--text-color);
+	margin: 0;
+	padding: 0;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* Navbar Personalizada */
+.navbar {
+	background-color: var(--nav-bg) !important;
+	box-shadow: var(--shadow-sm);
+	padding: 1rem 2rem !important;
+	margin-bottom: 2rem;
+	border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand {
+	font-weight: 800 !important;
+	color: var(--primary-color) !important;
+	font-size: 1.75rem !important;
+	letter-spacing: -0.5px;
+}
+
+.nav-link {
+	font-weight: 600 !important;
+	color: #64748b !important; /* Slate 500 */
+	padding: 0.5rem 1rem !important;
+	border-radius: 8px;
+	transition: all 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+	color: var(--primary-color) !important;
+	background-color: #e0e7ff; /* Indigo 50 */
+}
+
+/* Botones Bootstrap mejorados */
+.btn {
+	border-radius: 10px !important;
+	padding: 0.6rem 1.25rem !important;
+	font-weight: 600 !important;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	font-size: 0.875rem !important;
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-primary {
+	background-color: var(--primary-color) !important;
+	border-color: var(--primary-color) !important;
+	box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.4);
+}
+
+.btn-primary:hover {
+	background-color: var(--primary-hover) !important;
+	border-color: var(--primary-hover) !important;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 12px -1px rgba(99, 102, 241, 0.4);
+}
+
+.btn-outline-primary {
+	color: var(--primary-color) !important;
+	border-color: var(--primary-color) !important;
+}
+
+.btn-outline-primary:hover {
+	background-color: var(--primary-color) !important;
+	color: white !important;
+}
+
+.btn-danger {
+	background-color: #ef4444 !important;
+	border-color: #ef4444 !important;
+}
+
+/* Tabla Carrito */
+.table-container {
+	background: var(--card-bg);
+	border-radius: var(--radius);
+	padding: 2rem;
+	box-shadow: var(--shadow);
+	border: 1px solid var(--border-color);
+}
+
+.table {
+	margin-bottom: 0 !important;
+}
+
+.table thead th {
+	background-color: #f1f5f9; /* Slate 100 */
+	color: #475569; /* Slate 600 */
+	font-weight: 700;
+	text-transform: uppercase;
+	font-size: 0.75rem;
+	padding: 1rem !important;
+	border-bottom: 2px solid var(--border-color) !important;
+}
+
+.table tbody th,
+.table tbody td {
+	padding: 1.5rem 1rem !important;
+	vertical-align: middle;
+	border-bottom: 1px solid var(--border-color);
+	color: var(--text-color);
+}
+
+/* Títulos */
+h1 {
+	font-weight: 800;
+	color: var(--text-color);
+	margin-bottom: 1.5rem;
+	font-size: 2.5rem;
+	letter-spacing: -1px;
+}
+
+hr {
+	border-top: 2px solid var(--border-color);
+	opacity: 0.5;
+	margin-bottom: 2.5rem;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+	width: 10px;
+}
+
+::-webkit-scrollbar-track {
+	background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #cbd5e1;
+	border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: #94a3b8;
+}
